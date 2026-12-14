@@ -8,9 +8,10 @@ Deploy = Push auf `main`. Liegt lokal unter `Tankwart/website/`, ist im Haupt-Re
 | Datei | Zweck |
 |---|---|
 | `index.html` | Teaser (Tankanzeige, Name, ein Satz) |
-| `style.css` | Alle Styles, auch Impressum/Datenschutz |
-| `impressum.html`, `datenschutz.html` | Pflichtangaben |
+| `style.css` | Alle Styles (`.legal` für spätere Impressum-/Datenschutzseiten) |
 | `favicon.svg` | Icon |
 | `CNAME` | `www.tankwart-ki.de` |
 
 Farben: Hintergrund `#0b0d12`, Akzent Amber `#ffb020` → Orange `#ff7a1a`.
+
+Impressum und Datenschutz bewusst noch nicht online (Entscheidung 14.12.2026); vor dem ersten echten Inhalt/Angebot nachziehen.
